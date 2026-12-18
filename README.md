@@ -1,5 +1,7 @@
 # LearnHermes
 
+> **Archived (December 2026).** This project has been gracefully retired and is no longer actively maintained. The code remains here for reference.
+
 <p align="center"><img src="docs/brand-card.png" alt="LearnHermes — from install to power user" width="800"></p>
 
 > **Beta — v0.1.3-beta.** Verified on macOS: 89 behaviour tests, `hermes plugins validate` + `doctor`, and real-CLI runs on a scratch profile (no stray processes, no ticks from short-lived commands). Earlier betas were also checked live for the wizard, milestone verification, dashboard and delivery. Windows is not yet tested. **Beta testers wanted** — see the pinned issue.
